@@ -16,12 +16,12 @@
 #define VECCORE_DECLARE_CUDA_STRUCT(x) /* empty */
 #define VECCORE_DEVICE_CONSTANT
 
-#elif (defined(__CUDACC__) || defined(__NVCC__))
+#elif (defined(__CUDACC__) || defined(__NVCC__) || defined(__HIP__))
 
 #define VECCORE_IMPL_NAMESPACE cuda
 
 #define VECCORE_CUDA
-#ifdef __CUDA_ARCH__
+#if defined(__CUDA_ARCH__) || defined(__HIP_DEVICE_COMPILE__)
 #define VECCORE_CUDA_DEVICE_COMPILATION
 #endif
 
