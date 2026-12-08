@@ -2,7 +2,7 @@ cmake_minimum_required(VERSION 3.22...4.3)
 
 include(cmake/RecordCmdLine.cmake)
 
-project(VecCore LANGUAGES C CXX VERSION 0.8.2
+project(VecCore LANGUAGES C CXX VERSION 0.8.3
     DESCRIPTION "C++ Library for Portable SIMD Vectorization")
 
 set(CMAKE_CXX_STANDARD 17 CACHE STRING "C++ ISO Standard")
